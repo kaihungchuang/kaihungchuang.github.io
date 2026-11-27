@@ -360,44 +360,63 @@
         <h2 class="chapter-title">Milling a custom 2.85mm Dragon hotend</h2>
       </div>
 
-      <div class="photo-single" style="max-width:900px;margin:2rem auto;">
+      <p>The E3D V6 was the bottleneck. Its throat doubles as the mechanical mount for the heater block and nozzle, which sets a minimum wall thickness and limits how sharp the thermal transition between hot and cold zones can get. The Dragon separates those functions: the heater block mounts to the outside of the heatsink, leaving the stainless throat with no structural role and free to be as thin as the material allows. A sharper thermal zone means better sustained melt rate and cleaner retraction during print transitions. The problem was it only came in 1.75mm.</p>
+
+      <div class="photo-duo">
+        <img src="../images/voron-31.webp"
+             loading="lazy"
+             data-lightbox="voron"
+             data-caption=" "
+             alt="">
         <img src="../images/voron-30.webp"
              loading="lazy"
              data-lightbox="voron"
              data-caption=" "
              alt="">
       </div>
-      <p>The E3D V6 was the bottleneck. Its throat doubles as the mechanical mount for the heater block and nozzle, which sets a minimum wall thickness and limits how sharp the thermal transition between hot and cold zones can get. The Dragon separates those functions: the heater block mounts to the outside of the heatsink, leaving the stainless throat with no structural role and free to be as thin as the material allows. A sharper thermal zone means better sustained melt rate and cleaner retraction during print transitions. The problem was it only came in 1.75mm.</p>
+
+      <p>I disassembled one, measured every component with calipers, and redrew the full assembly in Fusion 360. The stainless throat was the one part I couldn't machine, so I combed McMaster-Carr and AliExpress for the best available tube stock; <strong>what I sourced was thinner-walled than the Dragon's original, better isolation than the production part.</strong> The threaded base I turned from raw hex bar, threaded M6, and reamed to 0.01mm for the press fit. The heatsink fins were too closely spaced for standard tooling, so I ground teeth off a slitting saw and built a fixture to run it as a lathe form tool. Both parts pressed onto the tube and locked by driving an oversized mandrel from the tailstock, expanding the tube wall outward into the copper; ends flared and turned smooth as sealing surfaces. <strong>Runs leak-free at 300°C printing polycarbonate. It became my primary hotend.</strong></p>
 
       <div class="photo-single" style="max-width:900px;margin:2rem auto;">
-        <video autoplay loop muted playsinline
-             preload="none" 
-             poster="../images/voron-26.webp"
-             data-lightbox="voron"
-             data-caption=" "
-             aria-label="a somewhat low resolution blurry footage of one of my earliest working prototype"
-             style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;cursor:zoom-in;">
-          <source src="../images/voron-26.webm" type="video/webm">
-        </video>
-      </div>
-      <div class="photo-trio">
-        <img src="../images/voron-27.webp"
+        <img src="../images/voron-32.webp"
              loading="lazy"
              data-lightbox="voron"
              data-caption=" "
              alt="">
-        <img src="../images/voron-28.webp"
+      <div class="photo-duo">
+        <img src="../images/voron-34.webp"
              loading="lazy"
              data-lightbox="voron"
              data-caption=" "
              alt="">
-        <img src="../images/voron-29.webp"
+        <img src="../images/voron-37.webp"
              loading="lazy"
              data-lightbox="voron"
              data-caption=" "
              alt="">
       </div>
+      <div class="photo-duo">
+        <img src="../images/voron-38.webp"
+             loading="lazy"
+             data-lightbox="voron"
+             data-caption=" "
+             alt="">
+        <img src="../images/voron-35.webp"
+             loading="lazy"
+             data-lightbox="voron"
+             data-caption=" "
+             alt="">
+      </div>
+
       <p>I disassembled one, measured every component with calipers, and redrew the full assembly in Fusion 360. The stainless throat was the one part I couldn't machine, so I combed McMaster-Carr and AliExpress for the best available tube stock; <strong>what I sourced was thinner-walled than the Dragon's original, better isolation than the production part.</strong> The threaded base I turned from raw hex bar, threaded M6, and reamed to 0.01mm for the press fit. The heatsink fins were too closely spaced for standard tooling, so I ground teeth off a slitting saw and built a fixture to run it as a lathe form tool. Both parts pressed onto the tube and locked by driving an oversized mandrel from the tailstock, expanding the tube wall outward into the copper; ends flared and turned smooth as sealing surfaces. <strong>Runs leak-free at 300°C printing polycarbonate. It became my primary hotend.</strong></p>
+
+      <div class="photo-single" style="max-width:900px;margin:2rem auto;">
+        <img src="../images/voron-33.webp"
+             loading="lazy"
+             data-lightbox="voron"
+             data-caption=" "
+             alt="">
+      </div>
 
     </div>
 
