@@ -105,7 +105,8 @@
     <a href="#ch03" class="tag-shortcut">Non-Square Configurator Bug ↓</a>
     <a href="#ch04" class="tag-shortcut">Accidental Optimal Kinematic Mount ↓</a>
     <a href="#ch05" class="tag-shortcut">Modular 1.75 + 2.85mm Printhead ↓</a>
-    <a href="#ch06" class="tag-shortcut">Magnetic Fume Extraction ↓</a>
+    <a href="#ch06" class="tag-shortcut">Dragon Hotend: 2.85mm Conversion ↓</a>
+    <a href="#ch07" class="tag-shortcut">Magnetic Fume Extraction ↓</a>
   </div>
 
   <div class="narrative">
@@ -352,11 +353,79 @@
       <p>Incorporating direct drive as a third modular configuration — alongside the existing Bowden 1.75mm and Bowden 2.85mm setups — meant the direct drive extruder now lived on the printhead carriage rather than on the frame. The nozzle datum system already handled the physical swap. What it created was a firmware problem nobody else in the community had: each combination of filament diameter and hotend type required its own firmware profile, with configuration differences significant enough that a simple variable swap was insufficient. The hardware modularity that made the machine flexible multiplied the firmware management problem directly, and there was no community solution to reference because nobody else was running this combination. A custom Octoprint plugin script handles the firmware config file swap automatically in two clicks when changing configurations. <strong>Swapping between hotend configurations takes seconds on both the hardware and software side.</strong></p>
     </div>
 
-<!-- 06/ Electronics and Fume Extraction -->
+<!-- 06/ Milling a custom 2.85mm Dragon hotend -->
 
     <div class="chapter" id="ch06">
       <div class="chapter-header">
         <span class="chapter-num">06 /</span>
+        <h2 class="chapter-title">Milling a custom 2.85mm Dragon hotend</h2>
+      </div>
+
+      <p>The E3D V6 was the bottleneck. Its throat doubles as the mechanical mount for the heater block and nozzle, which sets a minimum wall thickness and limits how sharp the thermal transition between hot and cold zones can get. The Dragon separates those functions: the heater block mounts to the outside of the heatsink, leaving the stainless throat with no structural role and free to be as thin as the material allows. A sharper thermal zone means better sustained melt rate and cleaner retraction during print transitions. The problem was it only came in 1.75mm.</p>
+
+      <div class="photo-duo">
+        <img src="../images/voron-31.webp"
+             loading="lazy"
+             data-lightbox="voron"
+             data-caption=" "
+             alt="">
+        <img src="../images/voron-30.webp"
+             loading="lazy"
+             data-lightbox="voron"
+             data-caption=" "
+             alt="">
+      </div>
+
+      <p>I disassembled one, measured every component with calipers, and redrew the full assembly in Fusion 360. The stainless throat was the one part I couldn't machine, so I combed McMaster-Carr and AliExpress for the best available tube stock; <strong>what I sourced was thinner-walled than the Dragon's original, better isolation than the production part.</strong> The threaded base I turned from raw hex bar, threaded M6, and reamed to 0.01mm for the press fit. The heatsink fins were too closely spaced for standard tooling, so I ground teeth off a slitting saw and built a fixture to run it as a lathe form tool. Both parts pressed onto the tube and locked by driving an oversized mandrel from the tailstock, expanding the tube wall outward into the copper; ends flared and turned smooth as sealing surfaces. <strong>Runs leak-free at 300°C printing polycarbonate. It became my primary hotend.</strong></p>
+
+      <div class="photo-single" style="max-width:900px;margin:2rem auto;">
+        <img src="../images/voron-32.webp"
+             loading="lazy"
+             data-lightbox="voron"
+             data-caption=" "
+             alt="">
+      <div class="photo-duo">
+        <img src="../images/voron-34.webp"
+             loading="lazy"
+             data-lightbox="voron"
+             data-caption=" "
+             alt="">
+        <img src="../images/voron-37.webp"
+             loading="lazy"
+             data-lightbox="voron"
+             data-caption=" "
+             alt="">
+      </div>
+      <div class="photo-duo">
+        <img src="../images/voron-38.webp"
+             loading="lazy"
+             data-lightbox="voron"
+             data-caption=" "
+             alt="">
+        <img src="../images/voron-35.webp"
+             loading="lazy"
+             data-lightbox="voron"
+             data-caption=" "
+             alt="">
+      </div>
+
+      <p>I disassembled one, measured every component with calipers, and redrew the full assembly in Fusion 360. The stainless throat was the one part I couldn't machine, so I combed McMaster-Carr and AliExpress for the best available tube stock; <strong>what I sourced was thinner-walled than the Dragon's original, better isolation than the production part.</strong> The threaded base I turned from raw hex bar, threaded M6, and reamed to 0.01mm for the press fit. The heatsink fins were too closely spaced for standard tooling, so I ground teeth off a slitting saw and built a fixture to run it as a lathe form tool. Both parts pressed onto the tube and locked by driving an oversized mandrel from the tailstock, expanding the tube wall outward into the copper; ends flared and turned smooth as sealing surfaces. <strong>Runs leak-free at 300°C printing polycarbonate. It became my primary hotend.</strong></p>
+
+      <div class="photo-single" style="max-width:900px;margin:2rem auto;">
+        <img src="../images/voron-33.webp"
+             loading="lazy"
+             data-lightbox="voron"
+             data-caption=" "
+             alt="">
+      </div>
+
+    </div>
+
+<!-- 07/ Electronics and Fume Extraction -->
+
+    <div class="chapter" id="ch07">
+      <div class="chapter-header">
+        <span class="chapter-num">07 /</span>
         <h2 class="chapter-title">Electronics, Fume Extraction, and Integrated Systems</h2>
       </div>
 
@@ -401,11 +470,11 @@
 
     </div>
 
-<!-- 07/ Community Recognition and Nozzle Cam -->
+<!-- 08/ Community Recognition and Nozzle Cam -->
 
-    <div class="chapter" id="ch07">
+    <div class="chapter" id="ch08">
       <div class="chapter-header">
-        <span class="chapter-num">07 /</span>
+        <span class="chapter-num">08 /</span>
         <h2 class="chapter-title">Community Recognition and the Nozzle Camera</h2>
       </div>
       <p>The build was documented throughout as a community build log. The non-square configuration, the custom milled bed with the nozzle probe tab (visually distinctive enough to attract sustained attention on its own), the modular printhead, and the wiring discipline combined into one of the most widely recognized Voron builds in the community. Not because of the earlier design suggestions, but from showing the work and explaining the reasoning. Serial number V2.180, under the 200th registered build, with all the custom modifications already incorporated before submission.</p>
